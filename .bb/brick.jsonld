@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "iupac-pka-dissociation-constants",
+  "description": "A digitized and curated collection of pKa (dissociation constant) measurements in aqueous solutions from IUPAC reference books (Serjeant and Perrin). Includes high quality experimental data for physical chemistry and drug design.",
+  "keywords": ["pKa", "dissociation constant", "IUPAC", "physical chemistry", "aqueous solution", "drug design"],
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dateCreated": "2026-01-30",
+  "version": "2.3.0",
+  "creator": {
+    "@type": "Organization",
+    "name": "BioBricks.ai"
+  },
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Potentiometry, Spectrophotometry, Conductometry",
+  "variableMeasured": ["pKa", "Temperature", "Ionic Strength"]
+}

@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "ncit": "http://purl.obolibrary.org/obo/NCIT_"
+  },
+  "columns": [
+    {
+      "name": "unique_id",
+      "description": "Unique identifier for the molecule entry",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    },
+    {
+      "name": "inchi",
+      "@type": "cheminf:CHEMINF_000113",
+      "description": "InChI string",
+      "dataType": "string"
+    },
+    {
+      "name": "pka_type",
+      "description": "Type of dissociation constant (e.g. pKaH1, pKb)",
+      "dataType": "string"
+    },
+    {
+      "name": "pka_value",
+      "@type": "ncit:C42645",
+      "description": "The pKa value (dissociation constant)",
+      "dataType": "float"
+    },
+    {
+      "name": "t",
+      "@type": "obo:PATO_0000146",
+      "description": "Temperature in degrees Celsius",
+      "unitCode": "CEL",
+      "dataType": "float"
+    },
+    {
+      "name": "remarks",
+      "description": "Comments for this specific datapoint",
+      "dataType": "string"
+    },
+    {
+      "name": "method",
+      "description": "Code for the method used",
+      "dataType": "string"
+    },
+    {
+      "name": "assessment",
+      "description": "IUPAC critical evaluation of the data uncertainty (Reliable, Approximate, Uncertain)",
+      "dataType": "string"
+    },
+    {
+      "name": "ref",
+      "description": "Reference code",
+      "dataType": "string"
+    },
+    {
+      "name": "ref_remarks",
+      "description": "Remarks pertaining specifically to the reference",
+      "dataType": "string"
+    },
+    {
+      "name": "entry_remarks",
+      "description": "Remarks pertaining to all entries for this chemical species",
+      "dataType": "string"
+    },
+    {
+      "name": "original_iupac_names",
+      "description": "Original IUPAC name in the reference",
+      "dataType": "string"
+    },
+    {
+      "name": "name_contributors",
+      "description": "Methods that produced viable SMILES names",
+      "dataType": "string"
+    },
+    {
+      "name": "num_name_contributors",
+      "description": "Number of methods that yielded a successful SMILES translation",
+      "dataType": "integer"
+    },
+    {
+      "name": "original_iupac_nicknames",
+      "description": "Secondary names identified",
+      "dataType": "string"
+    },
+    {
+      "name": "source",
+      "description": "Source reference book",
+      "dataType": "string"
+    },
+    {
+      "name": "pressure",
+      "description": "Pressure information",
+      "dataType": "string"
+    },
+    {
+      "name": "acidity_label",
+      "description": "Descriptor indicating whether the pK is acidic, basic, etc.",
+      "dataType": "string"
+    },
+    {
+      "name": "original_t",
+      "description": "Original temperature text",
+      "dataType": "string"
+    },
+    {
+      "name": "cosolvent",
+      "description": "Solvent information",
+      "dataType": "string"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "IUPAC Digitized pKa Dataset",
+  "url": "https://github.com/IUPAC/Dissociation-Constants",
+  "dateAccessed": "2026-01-30",
+  "dcterms:source": "IUPAC reference books (Serjeant and Perrin)",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "citation": "Zheng, Jonathan W. and Lafontant-Joseph, Olivier. (2025) IUPAC Digitized pKa Dataset, v2.3c. Copyright 2025 International Union of Pure and Applied Chemistry (IUPAC). Access at https://doi.org/10.5281/zenodo.7236453"
+}

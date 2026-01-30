@@ -1,0 +1,7 @@
+download/
+brick/
+.venv/
+.dvc/
+__pycache__/
+*.pyc
+.DS_Store
